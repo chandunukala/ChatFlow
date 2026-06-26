@@ -1,0 +1,14 @@
+# Compiled binaries
+server
+client
+sha_test
+
+# Temp files
+/tmp/
+*.o
+
+# Chat history (optional — remove this if you want history tracked)
+chatflow_history.txt
+
+# VS Code settings
+.vscode/
